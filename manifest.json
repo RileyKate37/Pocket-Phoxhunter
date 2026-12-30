@@ -1,0 +1,2269 @@
+{
+  "version": 1,
+  "protagonist": "1001",
+  "characters": {
+    "3201": {
+      "name": "角色3201",
+      "defaultSkin": "3201",
+      "skins": {
+        "3201": {
+          "states": {
+            "Skill": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3201/3201/3201_Skill.png"
+            },
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3201/3201/3201_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3201/3201/3201_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3201/3201/3201_Run.png"
+            }
+          },
+          "icon": "Icon/3201.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1101": {
+      "name": "角色1101",
+      "defaultSkin": "1101",
+      "skins": {
+        "1101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1101/1101/1101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1101/1101/1101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1101/1101/1101_Run.png"
+            }
+          },
+          "icon": "Icon/1101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1102": {
+      "name": "角色1102",
+      "defaultSkin": "1102",
+      "skins": {
+        "1102": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1102/1102/1102_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1102/1102/1102_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1102/1102/1102_Run.png"
+            }
+          },
+          "icon": "Icon/1102.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1103": {
+      "name": "角色1103",
+      "defaultSkin": "1103",
+      "skins": {
+        "1103": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1103/1103/1103_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1103/1103/1103_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1103/1103/1103_Run.png"
+            }
+          },
+          "icon": "Icon/1103.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1201": {
+      "name": "角色1201",
+      "defaultSkin": "1201",
+      "skins": {
+        "1201": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1201/1201/1201_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1201/1201/1201_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1201/1201/1201_Run.png"
+            }
+          },
+          "icon": "Icon/1201.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "120101": {
+      "name": "角色120101",
+      "defaultSkin": "120101",
+      "skins": {
+        "120101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/120101/120101/120101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/120101/120101/120101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/120101/120101/120101_Run.png"
+            }
+          },
+          "icon": "Icon/120101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1501": {
+      "name": "角色1501",
+      "defaultSkin": "1501",
+      "skins": {
+        "1501": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1501/1501/1501_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1501/1501/1501_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1501/1501/1501_Run.png"
+            }
+          },
+          "icon": "Icon/1501.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1502": {
+      "name": "角色1502",
+      "defaultSkin": "1502",
+      "skins": {
+        "1502": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1502/1502/1502_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1502/1502/1502_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1502/1502/1502_Run.png"
+            }
+          },
+          "icon": "Icon/1502.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1503": {
+      "name": "角色1503",
+      "defaultSkin": "1503",
+      "skins": {
+        "1503": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1503/1503/1503_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1503/1503/1503_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1503/1503/1503_Run.png"
+            }
+          },
+          "icon": "Icon/1503.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1504": {
+      "name": "角色1504",
+      "defaultSkin": "1504",
+      "skins": {
+        "1504": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1504/1504/1504_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1504/1504/1504_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1504/1504/1504_Run.png"
+            }
+          },
+          "icon": "Icon/1504.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1601": {
+      "name": "角色1601",
+      "defaultSkin": "1601",
+      "skins": {
+        "1601": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1601/1601/1601_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1601/1601/1601_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1601/1601/1601_Run.png"
+            }
+          },
+          "icon": "Icon/1601.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "160101": {
+      "name": "角色160101",
+      "defaultSkin": "160101",
+      "skins": {
+        "160101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/160101/160101/160101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/160101/160101/160101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/160101/160101/160101_Run.png"
+            }
+          },
+          "icon": "Icon/160101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "1801": {
+      "name": "角色1801",
+      "defaultSkin": "1801",
+      "skins": {
+        "1801": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1801/1801/1801_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1801/1801/1801_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/1801/1801/1801_Run.png"
+            }
+          },
+          "icon": "Icon/1801.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "2101": {
+      "name": "角色2101",
+      "defaultSkin": "2101",
+      "skins": {
+        "2101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2101/2101/2101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2101/2101/2101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2101/2101/2101_Run.png"
+            }
+          },
+          "icon": "Icon/2101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "2102": {
+      "name": "角色2102",
+      "defaultSkin": "2102",
+      "skins": {
+        "2102": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2102/2102/2102_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2102/2102/2102_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2102/2102/2102_Run.png"
+            }
+          },
+          "icon": "Icon/2102.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "2201": {
+      "name": "角色2201",
+      "defaultSkin": "2201",
+      "skins": {
+        "2201": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2201/2201/2201_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2201/2201/2201_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2201/2201/2201_Run.png"
+            }
+          },
+          "icon": "Icon/2201.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "220101": {
+      "name": "角色220101",
+      "defaultSkin": "220101",
+      "skins": {
+        "220101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/220101/220101/220101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/220101/220101/220101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/220101/220101/220101_Run.png"
+            }
+          },
+          "icon": "Icon/220101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "2301": {
+      "name": "角色2301",
+      "defaultSkin": "2301",
+      "skins": {
+        "2301": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2301/2301/2301_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2301/2301/2301_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2301/2301/2301_Run.png"
+            }
+          },
+          "icon": "Icon/2301.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "2401": {
+      "name": "角色2401",
+      "defaultSkin": "2401",
+      "skins": {
+        "2401": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2401/2401/2401_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2401/2401/2401_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/2401/2401/2401_Run.png"
+            }
+          },
+          "icon": "Icon/2401.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3101": {
+      "name": "角色3101",
+      "defaultSkin": "3101",
+      "skins": {
+        "3101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3101/3101/3101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3101/3101/3101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3101/3101/3101_Run.png"
+            }
+          },
+          "icon": "Icon/3101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3102": {
+      "name": "角色3102",
+      "defaultSkin": "3102",
+      "skins": {
+        "3102": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3102/3102/3102_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3102/3102/3102_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3102/3102/3102_Run.png"
+            }
+          },
+          "icon": "Icon/3102.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3103": {
+      "name": "角色3103",
+      "defaultSkin": "3103",
+      "skins": {
+        "3103": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3103/3103/3103_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3103/3103/3103_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3103/3103/3103_Run.png"
+            }
+          },
+          "icon": "Icon/3103.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3104": {
+      "name": "角色3104",
+      "defaultSkin": "3104",
+      "skins": {
+        "3104": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3104/3104/3104_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3104/3104/3104_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3104/3104/3104_Run.png"
+            }
+          },
+          "icon": "Icon/3104.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3202": {
+      "name": "角色3202",
+      "defaultSkin": "3202",
+      "skins": {
+        "3202": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3202/3202/3202_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3202/3202/3202_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3202/3202/3202_Run.png"
+            }
+          },
+          "icon": "Icon/3202.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3203": {
+      "name": "角色3203",
+      "defaultSkin": "3203",
+      "skins": {
+        "3203": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3203/3203/3203_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3203/3203/3203_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3203/3203/3203_Run.png"
+            }
+          },
+          "icon": "Icon/3203.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "3301": {
+      "name": "角色3301",
+      "defaultSkin": "3301",
+      "skins": {
+        "3301": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3301/3301/3301_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3301/3301/3301_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/3301/3301/3301_Run.png"
+            }
+          },
+          "icon": "Icon/3301.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4101": {
+      "name": "角色4101",
+      "defaultSkin": "4101",
+      "skins": {
+        "4101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4101/4101/4101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4101/4101/4101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4101/4101/4101_Run.png"
+            }
+          },
+          "icon": "Icon/4101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4102": {
+      "name": "角色4102",
+      "defaultSkin": "4102",
+      "skins": {
+        "4102": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4102/4102/4102_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4102/4102/4102_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4102/4102/4102_Run.png"
+            }
+          },
+          "icon": "Icon/4102.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4103": {
+      "name": "角色4103",
+      "defaultSkin": "4103",
+      "skins": {
+        "4103": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4103/4103/4103_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4103/4103/4103_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4103/4103/4103_Run.png"
+            }
+          },
+          "icon": "Icon/4103.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4201": {
+      "name": "角色4201",
+      "defaultSkin": "4201",
+      "skins": {
+        "4201": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4201/4201/4201_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4201/4201/4201_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4201/4201/4201_Run.png"
+            }
+          },
+          "icon": "Icon/4201.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4202": {
+      "name": "角色4202",
+      "defaultSkin": "4202",
+      "skins": {
+        "4202": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4202/4202/4202_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4202/4202/4202_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4202/4202/4202_Run.png"
+            }
+          },
+          "icon": "Icon/4202.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "4301": {
+      "name": "角色4301",
+      "defaultSkin": "4301",
+      "skins": {
+        "4301": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4301/4301/4301_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4301/4301/4301_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/4301/4301/4301_Run.png"
+            }
+          },
+          "icon": "Icon/4301.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "5101": {
+      "name": "角色5101",
+      "defaultSkin": "5101",
+      "skins": {
+        "5101": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5101/5101/5101_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5101/5101/5101_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5101/5101/5101_Run.png"
+            }
+          },
+          "icon": "Icon/5101.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "5102": {
+      "name": "角色5102",
+      "defaultSkin": "5102",
+      "skins": {
+        "5102": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5102/5102/5102_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5102/5102/5102_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5102/5102/5102_Run.png"
+            }
+          },
+          "icon": "Icon/5102.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "5301": {
+      "name": "角色5301",
+      "defaultSkin": "5301",
+      "skins": {
+        "5301": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5301/5301/5301_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5301/5301/5301_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5301/5301/5301_Run.png"
+            }
+          },
+          "icon": "Icon/5301.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    },
+    "5401": {
+      "name": "角色5401",
+      "defaultSkin": "5401",
+      "skins": {
+        "5401": {
+          "states": {
+            "Attack": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5401/5401/5401_Attack.png"
+            },
+            "Death": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5401/5401/5401_Death.png"
+            },
+            "Run": {
+              "frameWidth": 256,
+              "frameHeight": 256,
+              "columns": 4,
+              "frameCount": 16,
+              "fps": 27,
+              "startFrame": 0,
+              "facesLeft": true,
+              "path": "Character/5401/5401/5401_Run.png"
+            }
+          },
+          "icon": "Icon/5401.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Skill"
+      ]
+    }
+  },
+  "monsters": {
+    "10001": {
+      "name": "小怪10001",
+      "states": {
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10001/10001_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10001/10001_Death.png"
+        },
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10001/10001_Hit.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10001/10001_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10002": {
+      "name": "小怪10002",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10002/10002_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10002/10002_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10002/10002_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10002/10002_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10003": {
+      "name": "小怪10003",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10003/10003_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10003/10003_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10003/10003_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10003/10003_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10004": {
+      "name": "小怪10004",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10004/10004_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10004/10004_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10004/10004_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10004/10004_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10005": {
+      "name": "小怪10005",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10005/10005_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10005/10005_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10005/10005_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10005/10005_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10006": {
+      "name": "小怪10006",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10006/10006_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10006/10006_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10006/10006_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10006/10006_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10007": {
+      "name": "小怪10007",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10007/10007_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10007/10007_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10007/10007_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10007/10007_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    },
+    "10008": {
+      "name": "小怪10008",
+      "states": {
+        "Hit": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10008/10008_Hit.png"
+        },
+        "Attack": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10008/10008_Attack.png"
+        },
+        "Death": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10008/10008_Death.png"
+        },
+        "Run": {
+          "frameWidth": 256,
+          "frameHeight": 256,
+          "columns": 4,
+          "frameCount": 16,
+          "fps": 27,
+          "startFrame": 0,
+          "facesLeft": false,
+          "path": "Monster/10008/10008_Run.png"
+        }
+      },
+      "combatSequence": [
+        "Run",
+        "Attack",
+        "Hit",
+        "Death"
+      ]
+    }
+  },
+  "backgrounds": {
+    "BG01": {
+      "name": "场景BG01",
+      "layers": {
+        "Ground": {
+          "path": "Background/Combat/BG01/BG01_Ground.png",
+          "z": 1,
+          "top": 63,
+          "height": 31,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Mid": {
+          "path": "Background/Combat/BG01/BG01_Mid.png",
+          "z": 2,
+          "top": 17,
+          "height": 78,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG02": {
+      "name": "场景BG02",
+      "layers": {
+        "Mid": {
+          "path": "Background/Combat/BG02/BG02_Mid.png",
+          "z": 2,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Combat/BG02/BG02_Ground.png",
+          "z": 1,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG03": {
+      "name": "场景BG03",
+      "layers": {
+        "Mid": {
+          "path": "Background/Combat/BG03/BG03_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Combat/BG03/BG03_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG04": {
+      "name": "场景BG04",
+      "layers": {
+        "Mid": {
+          "path": "Background/Region/BG04/BG04_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Region/BG04/BG04_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG05": {
+      "name": "场景BG05",
+      "layers": {
+        "Mid": {
+          "path": "Background/Region/BG05/BG05_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Region/BG05/BG05_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG06": {
+      "name": "场景BG06",
+      "layers": {
+        "Mid": {
+          "path": "Background/Region/BG06/BG06_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Region/BG06/BG06_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG07": {
+      "name": "场景BG07",
+      "layers": {
+        "Mid": {
+          "path": "Background/Region/BG07/BG07_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Region/BG07/BG07_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    },
+    "BG08": {
+      "name": "场景BG08",
+      "layers": {
+        "Mid": {
+          "path": "Background/Region/BG08/BG08_Mid.png",
+          "z": 1,
+          "top": 19,
+          "height": 86,
+          "speed": 0.98,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        },
+        "Ground": {
+          "path": "Background/Region/BG08/BG08_Ground.png",
+          "z": 2,
+          "top": 70,
+          "height": 34,
+          "speed": 1.68,
+          "scrollInCombat": true,
+          "fit": "uniform"
+        }
+      }
+    }
+  },
+  "defaultCharacter": "1101"
+}

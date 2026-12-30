@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "characters": {
+    "width": 128,
+    "height": 128,
+    "anchorX": 0.5,
+    "anchorY": 1.0,
+    "positionX": 311,
+    "positionY": 128
+  },
+  "monsters": {
+    "width": 128,
+    "height": 128,
+    "anchorX": 0.5,
+    "anchorY": 1.0,
+    "positionX": -27,
+    "positionY": 128
+  },
+  "combat": {
+    "characterSpawnX": 220,
+    "monsterSpawnX": -27,
+    "meetX": 183,
+    "moveSpeed": 2.7,
+    "monsterRespawnInterval": 3,
+    "engageDistance": 37
+  },
+  "scenes": {
+    "BG01": {
+      "midBottomOffset": 0
+    }
+  },
+  "defaultScene": "BG06",
+  "combatScenes": [
+    "BG01",
+    "BG02",
+    "BG03"
+  ],
+  "idleScenes": [
+    "BG04",
+    "BG05",
+    "BG06",
+    "BG07",
+    "BG08"
+  ]
+}
